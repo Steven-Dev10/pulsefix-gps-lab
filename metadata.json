@@ -1,0 +1,6 @@
+{
+  "name": "PulseFix — GPS Physics & Gauss-Newton Lab",
+  "description": "Bilingual interactive 2D trilateration and 3D orbital GPS laboratory demonstrating clock bias, Gauss-Newton optimization, Einstein relativity drift, and GDOP sky geometry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
